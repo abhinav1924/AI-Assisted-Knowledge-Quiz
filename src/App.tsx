@@ -17,7 +17,7 @@ function App() {
           <div className="container mx-auto flex justify-between items-center">
             <h1 className="text-xl font-bold text-indigo-600">QuizGenius</h1>
             <a
-              href="https://github.com/titanslayer2746"
+              href="https://github.com/abhinav1924/AI-Assisted-Knowledge-Quiz"
               target="_blank"
               rel="noopener noreferrer"
               className="text-gray-500 hover:text-gray-700 flex items-center gap-2"
